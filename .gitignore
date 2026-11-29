@@ -387,4 +387,14 @@ dat*.yml
 
 # IDE / Editor folders already covered above
 
+# Track the OpenClaw workspace, except generated media and memory.
+!data/
+data/*
+!data/openclaw/
+data/openclaw/*
+!data/openclaw/workspace/
+!data/openclaw/workspace/**
+data/openclaw/workspace/**/media/
+data/openclaw/workspace/**/memory/
+
 # End of .gitignore
